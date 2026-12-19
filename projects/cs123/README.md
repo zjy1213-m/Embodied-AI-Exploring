@@ -80,3 +80,9 @@ https://github.com/datawhalechina/dive-into-embodied-ai
 
 获取相应模型后，将文件放入 shared/models/meshes/ 目录即可恢复实验所需的模型依赖。
 
+
+## Lab 4：搭建四足机器人（2026-12-19）
+
+[实验代码与运行说明](lab_4_pupper_v3/) · [第二篇学习记录](../../notes/2026-12-19_cs123_lab4.md)
+
+Lab 4 的无 STL 复测入口是 lab_4_pupper_v3/reproduce_results.py。完整 mesh 实验另需本地准备相应网格资源。

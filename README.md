@@ -1,4 +1,4 @@
-﻿# Embodied AI Learning Journey | 具身智能学习记录
+# Embodied AI Learning Journey | 具身智能学习记录
 
 从机器人控制与运动学出发，通过理论学习、代码复现和物理仿真，逐步探索具身智能系统的实现。
 
@@ -26,8 +26,11 @@
 | 2026-12-01 | 01 执行器与 PD 控制 | Pupper 单关节追踪与频率响应 | [Lab 1](projects/cs123/lab_1_pid_bode/) |
 | 2026-12-05 | 02 正运动学 | 单腿 FK、遥操作与工作空间 | [Lab 2](projects/cs123/lab_2_fk_teleop/) |
 | 2026-12-05 | 03 逆运动学 | DLS IK 与单腿悬空踏步 | [Lab 3](projects/cs123/lab_3_stepping/) |
+| 2026-12-19 | 04 搭建四足机器人 | 从几何骨架到 mesh、站立及形态变体 | [Lab 4](projects/cs123/lab_4_pupper_v3/) |
 
 **第一篇学习记录：** [Learning Log 01 — 从关节控制到单腿踏步](notes/2026-12-01_to_12-05_cs123.md)
+
+**第二篇学习记录：** [Learning Log 02 — 从几何骨架到四足机器人](notes/2026-12-19_cs123_lab4.md)
 
 ## 阶段成果
 
@@ -35,12 +38,18 @@
 | --- | --- | --- |
 | ![HFE tracking](projects/cs123/lab_1_pid_bode/portfolio/hfe_sine_0p3hz.gif) | ![FK teleop](projects/cs123/lab_2_fk_teleop/portfolio/leg_teleop.gif) | ![Stepping](projects/cs123/lab_3_stepping/portfolio/leg_stepping.gif) |
 
+**Lab 4：几何模型站立实验（重新录制）**
+
+![Lab 4 standing](projects/cs123/lab_4_pupper_v3/portfolio/skeleton_standing.gif)
+
+新增学习收获：完成固定/浮动基座建模、12 路执行器配置、关键帧与 IMU、站姿搜索和 PD 参数扫描；认识到机器人外观与物理属性是不同层次的建模问题。
+
 ## 下一阶段
 
 - [x] 执行器与 PD 控制
 - [x] 正运动学
 - [x] 逆运动学
-- [ ] 四足机器人本体建模
+- [x] 四足机器人本体建模
 - [ ] 模型驱动步态
 - [ ] 强化学习策略训练
 - [ ] 语言控制
@@ -55,4 +64,5 @@
 本仓库是个人学习复现记录，不是课程的原创实现。实验框架及共享模型来源于 Datawhale 的 [dive-into-embodied-ai](https://github.com/datawhalechina/dive-into-embodied-ai)，课程参考 [Stanford CS123](https://cs123-stanford.readthedocs.io/)。
 
 上游仓库声明采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)；保留原作者署名和相同许可条件。第三方模型及资产的具体许可需另行核实，详见 [来源与许可](ATTRIBUTION.md)。
+
 
